@@ -15,9 +15,9 @@ Buenos Aires, Argentina
 
 ### 👨‍💻 Sobre mí
 
-Estudiante de **Ingeniería en Sistemas de Información** en la Universidad Abierta Interamericana (UAI), enfocado en el desarrollo **Backend con C#, .NET y SQL Server**. 
+Estudiante de **Ingeniería en Sistemas de Información** en la Universidad Abierta Interamericana (UAI), orientado al desarrollo **Backend** con enfoque en **C#, .NET y SQL Server**. Me dedico a construir software estructurado, seguro y mantenible, combinando el rigor analítico de la ingeniería con buenas prácticas de desarrollo.
 
-Me especializo en diseñar aplicaciones estructuradas bajo **Clean Architecture** y arquitecturas en capas, aplicando principios **SOLID**, programación orientada a objetos, integridad de datos (dígitos verificadores DVH/DVV y bitácoras de auditoría) y desarrollo de APIs RESTful. Busco aportar en equipos de desarrollo donde pueda construir software mantenible, seguro y orientado a resolver problemas reales de negocio.
+Cuento con una sólida base en **Programación Orientada a Objetos (POO)**, diseño y consulta de bases de datos relacionales, desarrollo de **APIs RESTful** y aplicación de principios **SOLID**, **Clean Architecture** y arquitecturas en capas. Complemento mi perfil con conocimientos en **Python**, desarrollo web (**React, JavaScript, HTML/CSS**) y análisis de datos, lo que me permite tener una visión integral del ciclo de vida de una aplicación.
 
 ---
 
